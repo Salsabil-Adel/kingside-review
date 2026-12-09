@@ -1,0 +1,11 @@
+[Event "Messy \"annotated\" game"]
+[Site "?"]
+[Date "2022.11.20"]
+[Round "?"]
+[White "Carol"]
+[Black "Dave"]
+[Result "*"]
+
+% this whole line is an escape line and must be ignored
+1.e4 e5 2.Nf3 $1 Nc6 (2... Nf6 3. Nxe5 (3. Nc3) 3... d6) 3.Bb5!? {Ruy Lopez, a classic.} a6 ; rest of line comment
+4. Ba4 Nf6 5. 0-0 Be7 *

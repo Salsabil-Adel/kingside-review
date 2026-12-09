@@ -1,0 +1,18 @@
+{
+  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/1.jpg",
+  "player_id": 1,
+  "@id": "https://api.chess.com/pub/player/example_player",
+  "url": "https://www.chess.com/member/example_player",
+  "name": "Example Player",
+  "username": "example_player",
+  "title": "",
+  "followers": 12,
+  "country": "https://api.chess.com/pub/country/EG",
+  "location": "Alexandria",
+  "last_online": 1706400000,
+  "joined": 1500000000,
+  "status": "basic",
+  "is_streamer": false,
+  "verified": false,
+  "league": "Wood"
+}

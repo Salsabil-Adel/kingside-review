@@ -1,0 +1,112 @@
+{
+  "games": [
+    {
+      "url": "https://www.chess.com/game/live/100000000001",
+      "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2024.01.15\"]\n[Round \"-\"]\n[White \"example_player\"]\n[Black \"opponent_one\"]\n[Result \"1-0\"]\n[Timezone \"UTC\"]\n[ECO \"C41\"]\n[ECOUrl \"https://www.chess.com/openings/Philidor-Defense-3.Bc4-Bg4\"]\n[UTCDate \"2024.01.15\"]\n[UTCTime \"19:02:11\"]\n[WhiteElo \"1523\"]\n[BlackElo \"1498\"]\n[TimeControl \"180+2\"]\n[Termination \"example_player won by checkmate\"]\n[StartTime \"19:02:11\"]\n[EndDate \"2024.01.15\"]\n[EndTime \"19:07:40\"]\n[Link \"https://www.chess.com/game/live/100000000001\"]\n\n1. e4 {[%clk 0:03:01.9]} 1... e5 {[%clk 0:03:01.8]} 2. Nf3 {[%clk 0:03:02.7]} 2... d6 {[%clk 0:03:02.5]} 3. d4 {[%clk 0:03:03.4]} 3... Bg4 {[%clk 0:03:02.9]} 4. dxe5 {[%clk 0:03:04.1]} 4... Bxf3 {[%clk 0:03:03.6]} 5. Qxf3 {[%clk 0:03:05]} 5... dxe5 {[%clk 0:03:04.2]} 6. Bc4 {[%clk 0:03:05.8]} 6... Nf6 {[%clk 0:03:04.7]} 7. Qb3 {[%clk 0:03:06.1]} 7... Qe7 {[%clk 0:03:03.9]} 8. Nc3 {[%clk 0:03:06.9]} 8... c6 {[%clk 0:03:05.1]} 9. Bg5 {[%clk 0:03:07.4]} 9... b5 {[%clk 0:03:03.2]} 10. Nxb5 {[%clk 0:03:05.2]} 10... cxb5 {[%clk 0:03:02.8]} 11. Bxb5+ {[%clk 0:03:07]} 11... Nbd7 {[%clk 0:03:04.3]} 12. O-O-O {[%clk 0:03:07.9]} 12... Rd8 {[%clk 0:03:05.8]} 13. Rxd7 {[%clk 0:03:08.8]} 13... Rxd7 {[%clk 0:03:07.3]} 14. Rd1 {[%clk 0:03:09.6]} 14... Qe6 {[%clk 0:03:03.6]} 15. Bxd7+ {[%clk 0:03:10.3]} 15... Nxd7 {[%clk 0:03:05.2]} 16. Qb8+ {[%clk 0:03:11]} 16... Nxb8 {[%clk 0:03:05.9]} 17. Rd8# {[%clk 0:03:12.1]} 1-0\n",
+      "time_control": "180+2",
+      "end_time": 1705345660,
+      "rated": true,
+      "uuid": "00000000-0000-0000-0000-000000000001",
+      "initial_setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "fen": "3R2k1/8/8/8/8/8/8/2K5 b - - 0 17",
+      "time_class": "blitz",
+      "rules": "chess",
+      "white": {
+        "rating": 1523,
+        "result": "win",
+        "@id": "https://api.chess.com/pub/player/example_player",
+        "username": "example_player",
+        "uuid": "u-1"
+      },
+      "black": {
+        "rating": 1498,
+        "result": "checkmated",
+        "@id": "https://api.chess.com/pub/player/opponent_one",
+        "username": "Opponent_One",
+        "uuid": "u-2"
+      },
+      "eco": "https://www.chess.com/openings/Philidor-Defense-3.Bc4-Bg4"
+    },
+    {
+      "url": "https://www.chess.com/game/live/100000000002",
+      "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2024.01.20\"]\n[Round \"-\"]\n[White \"opponent_two\"]\n[Black \"example_player\"]\n[Result \"1/2-1/2\"]\n[Timezone \"UTC\"]\n[ECO \"C20\"]\n[ECOUrl \"https://www.chess.com/openings/Kings-Pawn-Opening-1...e5\"]\n[UTCDate \"2024.01.20\"]\n[UTCTime \"10:00:00\"]\n[WhiteElo \"1523\"]\n[BlackElo \"1498\"]\n[TimeControl \"900+10\"]\n[Termination \"Game drawn by agreement\"]\n\n1. e4 {[%clk 0:15:00]} 1... e5 {[%clk 0:15:00]} 1/2-1/2\n",
+      "time_control": "900+10",
+      "end_time": 1705745100,
+      "rated": true,
+      "uuid": "00000000-0000-0000-0000-000000000002",
+      "time_class": "rapid",
+      "rules": "chess",
+      "white": {
+        "rating": 1610,
+        "result": "agreed",
+        "username": "opponent_two"
+      },
+      "black": {
+        "rating": 1530,
+        "result": "agreed",
+        "username": "example_player"
+      }
+    },
+    {
+      "url": "https://www.chess.com/game/daily/200000000003",
+      "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2024.01.02\"]\n[Round \"-\"]\n[White \"example_player\"]\n[Black \"opponent_three\"]\n[Result \"0-1\"]\n[Timezone \"UTC\"]\n[UTCDate \"2024.01.02\"]\n[UTCTime \"08:30:00\"]\n[WhiteElo \"1523\"]\n[BlackElo \"1498\"]\n[TimeControl \"1/259200\"]\n[Termination \"opponent_three won on time\"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 0-1\n",
+      "time_control": "1/259200",
+      "end_time": 1706428800,
+      "rated": true,
+      "uuid": "00000000-0000-0000-0000-000000000003",
+      "time_class": "daily",
+      "rules": "chess",
+      "white": {
+        "rating": 1540,
+        "result": "timeout",
+        "username": "example_player"
+      },
+      "black": {
+        "rating": 1480,
+        "result": "win",
+        "username": "opponent_three"
+      }
+    },
+    {
+      "url": "https://www.chess.com/game/live/100000000004",
+      "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2024.01.25\"]\n[Round \"-\"]\n[White \"example_player\"]\n[Black \"opponent_four\"]\n[Result \"1-0\"]\n[Timezone \"UTC\"]\n[Variant \"Chess960\"]\n[SetUp \"1\"]\n[FEN \"bbqnnrkr/pppppppp/8/8/8/8/PPPPPPPP/BBQNNRKR w HFhf - 0 1\"]\n[UTCDate \"2024.01.25\"]\n[UTCTime \"21:00:00\"]\n[WhiteElo \"1523\"]\n[BlackElo \"1498\"]\n[TimeControl \"600\"]\n[Termination \"example_player won by resignation\"]\n\n1. g3 g6 2. Nf3 Nf6 1-0\n",
+      "time_control": "600",
+      "end_time": 1706217000,
+      "rated": false,
+      "uuid": "00000000-0000-0000-0000-000000000004",
+      "initial_setup": "bbqnnrkr/pppppppp/8/8/8/8/PPPPPPPP/BBQNNRKR w HFhf - 0 1",
+      "fen": "x",
+      "time_class": "rapid",
+      "rules": "chess960",
+      "white": {
+        "rating": 1500,
+        "result": "win",
+        "username": "example_player"
+      },
+      "black": {
+        "rating": 1500,
+        "result": "resigned",
+        "username": "opponent_four"
+      }
+    },
+    {
+      "url": "https://www.chess.com/game/live/100000000005",
+      "time_control": "60",
+      "end_time": 1706655600,
+      "rated": true,
+      "uuid": "00000000-0000-0000-0000-000000000005",
+      "time_class": "bullet",
+      "rules": "chess",
+      "white": {
+        "rating": 1400,
+        "result": "win",
+        "username": "example_player"
+      },
+      "black": {
+        "rating": 1390,
+        "result": "timeout",
+        "username": "opponent_five"
+      }
+    }
+  ]
+}

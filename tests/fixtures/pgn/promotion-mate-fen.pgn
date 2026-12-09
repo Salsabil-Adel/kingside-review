@@ -1,0 +1,11 @@
+[Event "Promotion test"]
+[Site "?"]
+[Date "2024.02.11"]
+[Round "?"]
+[White "Alice"]
+[Black "Bob"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "7k/P7/6K1/8/8/8/8/8 w - - 0 1"]
+
+1. a8=Q# 1-0

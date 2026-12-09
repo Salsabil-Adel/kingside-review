@@ -1,0 +1,12 @@
+[Event "Casual game"]
+[Site "?"]
+[Date "2023.05.03"]
+[Round "?"]
+[White "Alice"]
+[Black "Bob"]
+[Result "1-0"]
+[WhiteElo "1200"]
+[BlackElo "1150"]
+[TimeControl "300"]
+
+1. e4 e5 2. Qh5 Nc6 3. Bc4 Nf6 4. Qxf7# 1-0

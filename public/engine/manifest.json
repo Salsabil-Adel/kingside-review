@@ -1,0 +1,6 @@
+{
+  "script": "stockfish-19-lite-single.js",
+  "wasm": "stockfish-19-lite-single.wasm",
+  "flavor": "lite-single",
+  "version": "19.0.1"
+}

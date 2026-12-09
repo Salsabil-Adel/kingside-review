@@ -1,0 +1,7 @@
+{
+  "archives": [
+    "https://api.chess.com/pub/player/example_player/games/2023/11",
+    "https://api.chess.com/pub/player/example_player/games/2023/12",
+    "https://api.chess.com/pub/player/example_player/games/2024/01"
+  ]
+}
